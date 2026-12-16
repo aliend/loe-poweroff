@@ -21,13 +21,4 @@ SUMMARY:Відключення електроенергії (Група 4.2)
 DESCRIPTION:Група 4.2. Електроенергії немає з 10:00 до 12:30
 DTSTAMP:20261216T064641.621
 END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-4.2-1@loe-poweroff
-SEQUENCE:0
-DTSTART;TZID=Europe/Kyiv:20261216T213000
-DTEND;TZID=Europe/Kyiv:20261217T000000
-SUMMARY:Відключення електроенергії (Група 4.2)
-DESCRIPTION:Група 4.2. Електроенергії немає з 21:30 до 00:00
-DTSTAMP:20261216T064641.621
-END:VEVENT
 END:VCALENDAR
